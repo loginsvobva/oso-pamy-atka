@@ -1,1 +1,1 @@
-# oso-pamyatka
+# Voen-pamyatka
